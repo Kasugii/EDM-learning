@@ -1,0 +1,13 @@
+{
+  "name": "edm-server",
+  "version": "1.0.0",
+  "description": "Serveur PvP + leaderboard pour le jeu EDM",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "jsdom": "^29.1.1",
+    "ws": "^8.21.0"
+  }
+}
